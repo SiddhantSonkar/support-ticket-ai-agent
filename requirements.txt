@@ -1,3 +1,4 @@
 chromadb
 google-genai
 python-dotenv
+tokenizers<1.0

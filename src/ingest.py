@@ -8,6 +8,13 @@ except ImportError:
     import config
 
 
+def chunk(text, size=config.CHUNK_SIZE, overlap=config.CHUNK_OVERLAP):
+    out, i = [], 0
+    while i < len(text):
+        out.append(text[i : i + size])
+        i += size - overlap
+    return out
+
 
 def ingest():
     client = chromadb.PersistentClient(path=config.CHROMA_PATH)

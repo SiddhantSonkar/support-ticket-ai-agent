@@ -1,4 +1,13 @@
-chromadb
-google-genai
+openai
 python-dotenv
-tokenizers<1.0
+pydantic
+langgraph
+langchain-core
+langchain-community
+langchain-text-splitters
+chromadb
+sentence-transformers
+pandas
+streamlit
+fastapi
+uvicorn

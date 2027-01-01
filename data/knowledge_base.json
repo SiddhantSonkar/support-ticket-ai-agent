@@ -1,0 +1,32 @@
+[
+  {
+    "id": "kb_api_001",
+    "title": "API Rate Limit Exceeded",
+    "category": "api",
+    "content": "When a customer receives HTTP 429 responses, first verify current API usage against the account rate limit. If usage exceeds the configured limit, advise the customer to reduce request volume and implement exponential backoff. For critical production impact, escalate to API Engineering and Incident Response. Temporary rate-limit increases require engineering approval."
+  },
+  {
+    "id": "kb_api_002",
+    "title": "API Authentication Failure",
+    "category": "api",
+    "content": "For API authentication failures, verify that the API key is active and belongs to the correct account. Ask the customer to rotate the key if compromise is suspected. Never request that customers send secret API keys through support tickets."
+  },
+  {
+    "id": "kb_auth_001",
+    "title": "Account Login Problems",
+    "category": "authentication",
+    "content": "For login failures, verify account status and identity provider configuration. Password reset should be attempted before escalation. MFA problems should be routed to Identity and Access when standard recovery steps fail."
+  },
+  {
+    "id": "kb_billing_001",
+    "title": "Failed Subscription Payment",
+    "category": "billing",
+    "content": "When a subscription payment fails, verify payment status before making account changes. Ask the customer to update their payment method. Billing adjustments and manual credits require approval from Billing Operations."
+  },
+  {
+    "id": "kb_bug_001",
+    "title": "Product Bug Investigation",
+    "category": "bug",
+    "content": "For reproducible product bugs, collect reproduction steps, affected environment, expected behavior, actual behavior, and relevant logs. High-impact reproducible bugs should be escalated to Engineering."
+  }
+]

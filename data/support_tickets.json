@@ -1,0 +1,50 @@
+[
+  {
+    "ticket_id": "TCK-1001",
+    "customer_id": "cust_1001",
+    "subject": "Production API returning 429 errors",
+    "description": "Our production API has been returning 429 errors since this morning. Thousands of customer requests are failing and our service is effectively down. We need help immediately.",
+    "expected_category": "api",
+    "expected_priority": "critical"
+  },
+  {
+    "ticket_id": "TCK-1002",
+    "customer_id": "cust_1003",
+    "subject": "Subscription payment failed",
+    "description": "Our latest subscription payment failed, but we still need uninterrupted access to the platform. Please help us resolve the billing issue as soon as possible.",
+    "expected_category": "billing",
+    "expected_priority": "medium"
+  },
+  {
+    "ticket_id": "TCK-1003",
+    "customer_id": "cust_1002",
+    "subject": "Cannot log in after password reset",
+    "description": "I reset my password successfully but I still cannot log in to my account. The login page keeps rejecting the new password.",
+    "expected_category": "authentication",
+    "expected_priority": "medium"
+  },
+  {
+    "ticket_id": "TCK-1004",
+    "customer_id": "cust_1002",
+    "subject": "Request for custom dashboard export",
+    "description": "It would be useful if the dashboard could export reports directly to Excel with custom columns. Is this feature planned?",
+    "expected_category": "feature_request",
+    "expected_priority": "low"
+  },
+  {
+    "ticket_id": "TCK-1005",
+    "customer_id": "cust_1001",
+    "subject": "Dashboard crashes when opening analytics",
+    "description": "The analytics dashboard crashes every time we open the revenue report. This happens consistently across multiple browsers and is blocking our reporting workflow.",
+    "expected_category": "bug",
+    "expected_priority": "high"
+  },
+  {
+    "ticket_id": "TCK-1006",
+    "customer_id": "cust_1003",
+    "subject": "Incorrect invoice amount",
+    "description": "Our invoice appears to include an incorrect charge. The amount is higher than expected and we would like someone to review the invoice before the next billing cycle.",
+    "expected_category": "billing",
+    "expected_priority": "medium"
+  }
+]
